@@ -1,11 +1,11 @@
 #include <stdio.h>
 #include <conio.h>
 int main(){
-    char name[]="Shahid Ansari";
-    int age= 20;
-    char class[]="ECS";
+    char name[]="Aditya Bhatt";
+    int age= 18;
+    char class[]="Mech";
     char division[]="C1";
-    char UIN[]="261S012";
+    char UIN[]="261M021";
     printf("====================");
     printf("  STUDENT PROFILE   ");
     printf("====================");
